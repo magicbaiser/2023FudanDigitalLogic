@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+C:/Users/86130/Desktop/ALU4/ALU4.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/ALU4.sv,1695045285,systemVerilog,,C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/Hex7Seg.sv,,ALU4,,uvm,,,,,,
+C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/ALU4_Top.sv,1695045504,systemVerilog,,,,ALU4_Top,,uvm,,,,,,
+C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/Hex7Seg.sv,1695045285,systemVerilog,,C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/X7Seg.sv,,Hex7Seg,,uvm,,,,,,
+C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/X7Seg.sv,1695048193,systemVerilog,,C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/ALU4_Top.sv,,X7Seg,,uvm,,,,,,

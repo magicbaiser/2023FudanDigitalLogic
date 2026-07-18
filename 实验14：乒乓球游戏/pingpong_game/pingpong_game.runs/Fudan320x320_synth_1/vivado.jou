@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Dec 18 13:06:26 2023
+# Process ID: 29244
+# Current directory: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/Fudan320x320_synth_1
+# Command line: vivado.exe -log Fudan320x320.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fudan320x320.tcl
+# Log file: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/Fudan320x320_synth_1/Fudan320x320.vds
+# Journal file: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/Fudan320x320_synth_1\vivado.jou
+#-----------------------------------------------------------
+source Fudan320x320.tcl -notrace

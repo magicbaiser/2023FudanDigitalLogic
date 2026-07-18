@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Nov 27 20:15:45 2023
+# Process ID: 11212
+# Current directory: C:/Users/86130/Desktop/digited_clock/digited_clock.runs/synth_1
+# Command line: vivado.exe -log digited_clock_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source digited_clock_Top.tcl
+# Log file: C:/Users/86130/Desktop/digited_clock/digited_clock.runs/synth_1/digited_clock_Top.vds
+# Journal file: C:/Users/86130/Desktop/digited_clock/digited_clock.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source digited_clock_Top.tcl -notrace

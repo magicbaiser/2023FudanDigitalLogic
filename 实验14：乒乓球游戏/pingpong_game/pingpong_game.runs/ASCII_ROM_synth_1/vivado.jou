@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Dec 18 13:09:50 2023
+# Process ID: 4960
+# Current directory: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/ASCII_ROM_synth_1
+# Command line: vivado.exe -log ASCII_ROM.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ASCII_ROM.tcl
+# Log file: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/ASCII_ROM_synth_1/ASCII_ROM.vds
+# Journal file: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/ASCII_ROM_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ASCII_ROM.tcl -notrace

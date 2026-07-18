@@ -1,0 +1,19 @@
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto c5539b1841314e79994928517bc3df41 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot ALU4_Top_behav xil_defaultlib.ALU4_Top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 5 differs from formal bit length 16 for port 'x' [C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/X7Seg.sv:81]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/ALU4.sv" Line 1. Module ALU4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/86130/Desktop/ALU4/ALU4.srcs/sources_1/new/ALU4.sv" Line 1. Module ALU4 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.Hex7Seg
+Compiling module xil_defaultlib.X7Seg
+Compiling module xil_defaultlib.ALU4
+Compiling module xil_defaultlib.ALU4_Top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot ALU4_Top_behav

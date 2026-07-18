@@ -1,0 +1,89 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Tue Dec 12 14:37:26 2023
+| Host         : LAPTOP-QU516I60 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file pingpong_music_Top_control_sets_placed.rpt
+| Design       : pingpong_music_Top
+| Device       : xc7a100t
+-----------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    11 |
+|    Minimum number of control sets                        |    11 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    42 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    11 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     3 |
+| >= 12 to < 14      |     2 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     3 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              34 |           20 |
+| No           | No                    | Yes                    |              45 |           16 |
+| No           | Yes                   | No                     |              17 |            6 |
+| Yes          | No                    | No                     |               1 |            1 |
+| Yes          | No                    | Yes                    |              10 |            3 |
+| Yes          | Yes                   | No                     |              27 |            9 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+------------------------+-------------------------------+------------------+----------------+--------------+
+|     Clock Signal     |      Enable Signal     |        Set/Reset Signal       | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------+------------------------+-------------------------------+------------------+----------------+--------------+
+|  M1/C2/clk2MHz_reg_0 | M1/address[16]_i_2_n_0 |                               |                1 |              1 |         1.00 |
+|  CLK100MHZ_IBUF_BUFG |                        | M1/C2/frequency[5]_i_1__0_n_0 |                1 |              6 |         6.00 |
+|  M1/C2/clk2MHz_reg_0 |                        |                               |                4 |              9 |         2.25 |
+|  clk_BUFG            | P1/bar_y_t[10]_i_1_n_0 | BTND_IBUF                     |                3 |             10 |         3.33 |
+|  C1/Q_BUFG[0]        |                        | V1/hMaxed                     |                5 |             11 |         2.20 |
+|  C1/Q_BUFG[0]        | V1/yPixel[10]_i_2_n_0  | V1/yPixel[10]_i_1_n_0         |                5 |             11 |         2.20 |
+|  CLK100MHZ_IBUF_BUFG |                        |                               |                8 |             12 |         1.50 |
+|  C1/Q_BUFG[0]        |                        |                               |                8 |             13 |         1.62 |
+|  M1/C2/clk2MHz_reg_0 | M1/address[16]_i_2_n_0 | M1/address[16]_i_1_n_0        |                4 |             16 |         4.00 |
+|  clk_BUFG            |                        | BTND_IBUF                     |               10 |             22 |         2.20 |
+|  CLK100MHZ_IBUF_BUFG |                        | BTND_IBUF                     |                6 |             23 |         3.83 |
++----------------------+------------------------+-------------------------------+------------------+----------------+--------------+
+
+

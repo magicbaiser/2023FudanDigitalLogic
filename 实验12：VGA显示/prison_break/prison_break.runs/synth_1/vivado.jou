@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Dec  4 12:01:16 2023
+# Process ID: 16532
+# Current directory: C:/Users/86130/Desktop/prison_break/prison_break.runs/synth_1
+# Command line: vivado.exe -log VGA_Stripes_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source VGA_Stripes_Top.tcl
+# Log file: C:/Users/86130/Desktop/prison_break/prison_break.runs/synth_1/VGA_Stripes_Top.vds
+# Journal file: C:/Users/86130/Desktop/prison_break/prison_break.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source VGA_Stripes_Top.tcl -notrace

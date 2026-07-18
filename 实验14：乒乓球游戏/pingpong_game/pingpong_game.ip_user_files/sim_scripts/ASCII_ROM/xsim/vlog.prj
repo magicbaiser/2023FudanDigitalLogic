@@ -1,0 +1,6 @@
+verilog xil_defaultlib  \
+"../../../../pingpong_game.gen/sources_1/ip/ASCII_ROM/sim/ASCII_ROM.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

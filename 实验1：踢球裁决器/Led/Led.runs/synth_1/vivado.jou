@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Sep  4 13:06:17 2023
+# Process ID: 41084
+# Current directory: C:/Users/86130/Desktop/Led/Led.runs/synth_1
+# Command line: vivado.exe -log led.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source led.tcl
+# Log file: C:/Users/86130/Desktop/Led/Led.runs/synth_1/led.vds
+# Journal file: C:/Users/86130/Desktop/Led/Led.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source led.tcl -notrace

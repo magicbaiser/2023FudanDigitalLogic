@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Dec 12 14:35:40 2023
+# Process ID: 22040
+# Current directory: C:/Users/86130/Desktop/gamePictureMusic/gamePictureMusic.runs/synth_1
+# Command line: vivado.exe -log pingpong_music_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source pingpong_music_Top.tcl
+# Log file: C:/Users/86130/Desktop/gamePictureMusic/gamePictureMusic.runs/synth_1/pingpong_music_Top.vds
+# Journal file: C:/Users/86130/Desktop/gamePictureMusic/gamePictureMusic.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source pingpong_music_Top.tcl -notrace

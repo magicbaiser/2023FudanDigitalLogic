@@ -1,0 +1,14 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sim_1/new/Green74LS138_sim.sv,1696852946,systemVerilog,,,,Green74LS138_sim,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green1.sv,1696829302,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green74LS138_1.sv,,Green1,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green1_Top.sv,1696846035,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green1.sv,,Green1_Top,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green2.sv,1696850982,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green2_Top.sv,,Green2,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green2_Top.sv,1696850982,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sim_1/new/Green74LS138_sim.sv,,Green2_Top,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green74LS138_1.sv,1696829308,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green74LS138_2.sv,,Green74LS138_1,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green74LS138_2.sv,1696829317,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Hex7Seg.sv,,Green74LS138_2,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Hex7Seg.sv,1696829320,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/x7seg.sv,,Hex7Seg,,uvm,,,,,,
+C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/x7seg.sv,1696829329,systemVerilog,,C:/Users/86130/Desktop/Green74LS138/Green74LS138.srcs/sources_1/new/Green2.sv,,x7seg,,uvm,,,,,,

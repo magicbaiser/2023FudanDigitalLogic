@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../ALU4.srcs/sources_1/new/ALU4.sv" \
+"../../../../ALU4.srcs/sources_1/new/Hex7Seg.sv" \
+"../../../../ALU4.srcs/sources_1/new/X7Seg.sv" \
+"../../../../ALU4.srcs/sources_1/new/ALU4_Top.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

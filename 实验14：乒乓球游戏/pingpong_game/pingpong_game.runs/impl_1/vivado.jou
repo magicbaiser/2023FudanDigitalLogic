@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Dec 21 16:03:30 2023
+# Process ID: 12608
+# Current directory: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/impl_1
+# Command line: vivado.exe -log pingpong_text_Top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source pingpong_text_Top.tcl -notrace
+# Log file: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/impl_1/pingpong_text_Top.vdi
+# Journal file: C:/Users/86130/Desktop/pingpong_game/pingpong_game.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source pingpong_text_Top.tcl -notrace

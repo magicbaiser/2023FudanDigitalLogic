@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../Green74LS138.srcs/sources_1/new/Green1_Top.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/Green1.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/Green74LS138_1.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/Green74LS138_2.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/Hex7Seg.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/x7seg.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/Green2.sv" \
+"../../../../Green74LS138.srcs/sources_1/new/Green2_Top.sv" \
+"../../../../Green74LS138.srcs/sim_1/new/Green74LS138_sim.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

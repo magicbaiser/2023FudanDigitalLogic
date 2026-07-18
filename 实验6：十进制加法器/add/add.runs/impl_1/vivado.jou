@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Oct 16 14:23:51 2023
+# Process ID: 26852
+# Current directory: C:/Users/86130/Desktop/add/add.runs/impl_1
+# Command line: vivado.exe -log add_Top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source add_Top.tcl -notrace
+# Log file: C:/Users/86130/Desktop/add/add.runs/impl_1/add_Top.vdi
+# Journal file: C:/Users/86130/Desktop/add/add.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source add_Top.tcl -notrace
